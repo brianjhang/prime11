@@ -1,0 +1,16 @@
+# Never commit Microsoft Windows images, ISOs, or build binaries
+*.iso
+*.wim
+*.esd
+*.cab
+*.msu
+*.sha256
+oscdimg.exe
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
